@@ -1,0 +1,20 @@
+# Simulink generated files (rebuilt automatically when the model is opened or run)
+slprj/
+**/slprj/
+*.slxc
+*.autosave
+*.slx.autosave
+*.slx.r20*
+*.slxc.*
+
+# MATLAB temporary and editor files
+*.asv
+*.m~
+*.mex*
+*.mlx.bak
+matlab.mat
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

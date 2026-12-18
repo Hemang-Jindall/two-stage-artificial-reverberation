@@ -1,0 +1,6 @@
+Method,T60_RMSE_seconds,Max_abs_T60_error_seconds,Crossover_Hz
+GEQ only,0.03046,0.04731,
+Median gain + GEQ,0.01187,0.03622,
+Median gain + notch + GEQ,0.05739,0.13783,
+Proposed two-stage (paper illustrative crossover),0.39987,0.84877,300
+Proposed two-stage (Pori-specific tuned crossover),0.03446,0.11069,6000

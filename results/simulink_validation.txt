@@ -1,0 +1,11 @@
+Simulink feedback reverberator run
+Sampling rate: 44100 Hz
+Delay: 4410 samples (0.100 s)
+Shelf crossover: 300 Hz
+GEQ-only peak absolute amplitude: 1
+Proposed peak absolute amplitude: 1
+Proposed first 300 ms RMS mean: 0.00826215385
+Proposed final 300 ms RMS mean: 3.98891268e-06
+Proposed final/initial RMS ratio: 0.000482793319
+Note: GEQ-only endpoint instability is the comparison problem discussed in the paper.
+The two-stage branch should remain bounded and decay.
